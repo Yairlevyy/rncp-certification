@@ -1,0 +1,6 @@
+Certification RNCP35288 - CDSD - Yair Levy
+
+Bloc 1 - Construction et alimentation d'une infrastructure de gestion de donnees
+Projet : Kayak
+
+Lien GitHub : https://github.com/Yairlevyy/rncp-certification/tree/main/Bloc-1

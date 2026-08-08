@@ -1,0 +1,6 @@
+Certification RNCP35288 - CDSD - Yair Levy
+
+Bloc 4 - Analyse predictive de donnees non-structurees par l'intelligence artificielle
+Projet : AT&T Spam Detector
+
+Lien GitHub : https://github.com/Yairlevyy/rncp-certification/tree/main/Bloc-4

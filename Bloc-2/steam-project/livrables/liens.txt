@@ -1,0 +1,6 @@
+Steam Market Analysis, Bloc 2
+
+Le bouton publish de Databricks n'est disponible que sur l'offre payante : les notebooks
+ont donc ete exportes en HTML (dossier html/ du projet, lisibles dans un navigateur) et
+le dashboard en PDF (steam_dashboard_export.pdf, dans ce dossier). La definition du
+dashboard est egalement fournie (Steam Market Analysis.lvdash.json).

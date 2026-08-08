@@ -1,0 +1,6 @@
+Certification RNCP35288 - CDSD - Yair Levy
+
+Bloc 3 - Analyse predictive de donnees structurees par l'intelligence artificielle
+Projets : Walmart Sales + Conversion Rate Challenge + Uber Hot Zones
+
+Lien GitHub : https://github.com/Yairlevyy/rncp-certification/tree/main/Bloc-3

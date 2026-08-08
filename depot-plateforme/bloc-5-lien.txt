@@ -1,0 +1,6 @@
+Certification RNCP35288 - CDSD - Yair Levy
+
+Bloc 5 - Industrialisation d'un algorithme d'apprentissage automatique et automatisation des processus de decision
+Projet : GetAround
+
+Lien GitHub : https://github.com/Yairlevyy/getaround-project

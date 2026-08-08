@@ -1,0 +1,6 @@
+Certification RNCP35288 - CDSD - Yair Levy
+
+Bloc 2 - Analyse exploratoire, descriptive et inferentielle de donnees
+Projets : Speed Dating (Tinder) + Steam (Spark)
+
+Lien GitHub : https://github.com/Yairlevyy/rncp-certification/tree/main/Bloc-2

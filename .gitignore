@@ -1,0 +1,23 @@
+# --- Environnements ---
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# --- Secrets ---
+.env
+
+# --- OS / outils ---
+.DS_Store
+_to_delete/
+
+# --- MLflow local ---
+mlruns/
+
+# --- Donnees volumineuses (non versionnees, voir le README de chaque projet) ---
+Bloc-2/steam-project/data/steam_game_output.json
+Bloc-3/uber-hot-zones/data/uber-raw-data-*
+
+# --- Repos autonomes (chacun a son propre repo GitHub) ---
+Bloc-5/getaround-project/
+Bloc-6/empreinte-carbone-project/
